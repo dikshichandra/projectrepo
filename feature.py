@@ -1,2 +1,2 @@
-def sub(a, b):
-    return a - b
+def add_two(a, b):
+    return a + b
